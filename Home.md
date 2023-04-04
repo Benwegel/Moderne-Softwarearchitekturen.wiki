@@ -12,7 +12,7 @@ Um den Richtlinien der EU gerecht zu bleiben, müssen Simulationen aller E-Fahrz
 
 ## Entscheidung
 
-Für die Umsetzung dieses Simulationsergebnisses, haben wir uns für das Architektur-Pattern "Pipes und Filter" entschieden, da dieses Pattern unseren Vorstellungen des Programmablaufs entspricht. In der ersten Pipe wird die Konfigurationsnummer des Dokumentendrucks an das System übergeben und dort dekodiert. Daraufhin werden dann zuerst über die Schnittstelle von Logistics die Gewichte und Abmessungen abgefragt und anschließend gespeichert. Die nächsten Pipes beinhalten die Abfrage der Messdaten über die Schnittstelle zu Vehicle-Data und ebenfalls das anschließende Speichern. Abschließend wird dann aus diesen Daten das Simulationsergebnis mit vesto4j erstellt und in der letzten Pipe an den Dokumentendruck zurückgeliefert.
+Für die Umsetzung dieses Simulationsergebnisses, haben wir uns für das Architektur-Pattern "Pipes und Filter" entschieden, da dieses Pattern unseren Vorstellungen des Programmablaufs entspricht. In der ersten Pipe wird die Konfigurationsnummer des Dokumentendrucks an das System übergeben und dort dekodiert. Daraufhin werden dann zuerst über die Schnittstelle von Logistics die Gewichte und Abmessungen abgefragt und anschließend gespeichert. Die nächsten Pipes beinhalten die Abfrage der Messdaten über die Schnittstelle zu Vehicle-Data und ebenfalls das anschließende Speichern. Abschließend wird dann aus diesen Daten das Simulationsergebnis mit vecto4j erstellt und in der letzten Pipe an den Dokumentendruck zurückgeliefert.
 
 ## Konsequenzen
 
