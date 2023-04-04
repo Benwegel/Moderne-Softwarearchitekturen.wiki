@@ -16,6 +16,7 @@ Für die Umsetzung dieses Simulationsergebnisses, haben wir uns für das Archite
 
 ## Konsequenzen
 
-Durch die Pipes-und-Filter-Architektur wird der Prozess schritt für schritt ausgeführt. Der Vorteil dessen ist die Übersichtlichkeit und die Vereinfachung des Vorgangs, da der Programmablauf sequenziell ist. 
+Durch die Pipes-und-Filter-Architektur wird der Prozess schritt für schritt ausgeführt. Der Vorteil dessen ist die Übersichtlichkeit und die Vereinfachung des Vorgangs, da der Programmablauf sequenziell ist. Zudem hat das Pattern den Vorteil, durch seine Modularität, die Wartung und Erweiterung der Software zu erleichtern. Es ist flexibel, sodass man neue Filter mit neuen Funktionen leicht hinzufügen kann, sollte es beispielsweise zu einer erneuten Veränderung der Gesetzeslage kommen. Jeder Filter kann für sich getestet werden, und es gibt eine klare Trennung der Verantwortlichkeiten. Zudem können die Filter auch in anderen Systemen verwendet werden, sollte es weitere Änderungen der Gesetzeslage geben.
 
-Durch das Verbinden der Pipes gibt es keinen gemeinsamen Status, sodass die Laufzeit bei einem anderen Architekturpattern eventuell verkürzt werden könnte, da gewisse Abläufe in dem Programm, wie zum Beispiel der Aufruf der beiden Schnittstellen zu Logistics und Vehicle-Data gleichzeitig aufgerufen werden könnten.
+
+Durch das Verbinden der Pipes gibt es keinen gemeinsamen Status, sodass die Laufzeit bei einem anderen Architekturpattern eventuell verkürzt werden könnte, da gewisse Abläufe in dem Programm, wie zum Beispiel der Aufruf der beiden Schnittstellen zu Logistics und Vehicle-Data gleichzeitig aufgerufen werden könnten. Außerdem kann es zu innerhalb einer Pipeline zu Datenverlust kommen. 
