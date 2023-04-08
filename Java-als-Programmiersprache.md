@@ -12,11 +12,14 @@ Um den Richtlinien der EU gerecht zu bleiben, müssen Simulationen aller E-Fahrz
 
 ## Entscheidung
 
-Für die Umsetzung dieses Simulationsergebnisses, haben wir uns für das Architektur-Pattern "Pipes und Filter" entschieden, da dieses Pattern unseren Vorstellungen des Programmablaufs entspricht. In der ersten Pipe wird die Konfigurationsnummer des Dokumentendrucks an das System übergeben und dort dekodiert. Daraufhin werden dann zuerst über die Schnittstelle von Logistics die Gewichte und Abmessungen abgefragt und anschließend gespeichert. Die nächsten Pipes beinhalten die Abfrage der Messdaten über die Schnittstelle zu Vehicle-Data und ebenfalls das anschließende Speichern. Abschließend wird dann aus diesen Daten das Simulationsergebnis mit vecto4j erstellt und in der letzten Pipe an den Dokumentendruck zurückgeliefert.
+Unsere Entscheidungsmöglichkeiten dazu, welche Programmiersprache wir für die programmiertechnische Umsetzung des Simulationsergebnisses anwenden, sind relativ begrenzt. Das liegt daran, dass wir bisher nur mit der Programmiersprache "Java" programmiert haben. Somit haben wir uns auch für Java entschieden, und andere Programmiersprachen sind nicht sehr stark in Frage gekommen.
+Als Entwicklungsumgebung haben wir uns für "Eclipse" entschieden. Dort haben wir "Packages" erstellt, um den Code in logisch zusammenhängende Gruppen zu organisieren und um eine gewisse Struktur zu schaffen. In diesen befinden sich die jeweiligen Klassen, die benötigt werden, um die Architektur auf programmiertechnische Weise umzusetzen, wie beispielsweise die "Pipes und Filter"-Architektur.
+
 
 ## Konsequenzen
 
-Durch die Pipes-und-Filter-Architektur wird der Prozess schritt für schritt ausgeführt. Der Vorteil dessen ist die Übersichtlichkeit und die Vereinfachung des Vorgangs, da der Programmablauf sequenziell ist. Zudem hat das Pattern den Vorteil, durch seine Modularität, die Wartung und Erweiterung der Software zu erleichtern. Es ist flexibel, sodass man neue Filter mit neuen Funktionen leicht hinzufügen kann, sollte es beispielsweise zu einer erneuten Veränderung der Gesetzeslage kommen. Jeder Filter kann für sich getestet werden, und es gibt eine klare Trennung der Verantwortlichkeiten. Zudem können die Filter auch in anderen Systemen verwendet werden, sollte es weitere Änderungen der Gesetzeslage geben.
+Neben der Tatsache, dass wir bisher nur mit Java programmiert haben, bietet die Programmiersprache auch viele weitere Vorteile. Java ist vor allem plattformunabhängig und kann so auf unterschiedlichen Betriebssystemen ausgeführt werden, ohne dafür den Code selbst ändern zu müssen. 
+Ein weiterer Grund liegt in der Robustheit von Java: dadurch, dass der Compiler die Korrektheit des Codes während der Kompilierung überprüft, werden Fehler bereits zur Kompilierzeit erkannt und nicht erst zur Laufzeit.
+Außerdem verfügt Java über eine sehr umfangreiche Standardbibliothek. Diese enthält viele nützliche Klassen und Methoden, die uns die Arbeit erleichtern können.
+Darüber hinaus gilt Java allgemein als eine der beliebtesten und weit verbreitetsten  Programmiersprache, sodass es entsprechend viele Entwickler und Ressourcen dazu gibt, die uns bei der Entwicklung und/oder bei Fehlerbehebungen helfen können.
 
-
-Durch das Verbinden der Pipes gibt es keinen gemeinsamen Status, sodass die Laufzeit bei einem anderen Architekturpattern eventuell verkürzt werden könnte, da gewisse Abläufe in dem Programm, wie zum Beispiel der Aufruf der beiden Schnittstellen zu Logistics und Vehicle-Data gleichzeitig aufgerufen werden könnten. Außerdem kann es zu innerhalb einer Pipeline zu Datenverlust kommen. 
