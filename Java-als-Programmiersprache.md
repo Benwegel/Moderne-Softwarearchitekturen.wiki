@@ -19,7 +19,10 @@ Als Entwicklungsumgebung haben wir uns für "Eclipse" entschieden. Dort haben wi
 ## Konsequenzen
 
 Neben der Tatsache, dass wir bisher nur mit Java programmiert haben, bietet die Programmiersprache auch viele weitere Vorteile. Java ist vor allem plattformunabhängig und kann so auf unterschiedlichen Betriebssystemen ausgeführt werden, ohne dafür den Code selbst ändern zu müssen. 
+
 Ein weiterer Grund liegt in der Robustheit von Java: dadurch, dass der Compiler die Korrektheit des Codes während der Kompilierung überprüft, werden Fehler bereits zur Kompilierzeit erkannt und nicht erst zur Laufzeit.
+
 Außerdem verfügt Java über eine sehr umfangreiche Standardbibliothek. Diese enthält viele nützliche Klassen und Methoden, die uns die Arbeit erleichtern können.
+
 Darüber hinaus gilt Java allgemein als eine der beliebtesten und weit verbreitetsten  Programmiersprache, sodass es entsprechend viele Entwickler und Ressourcen dazu gibt, die uns bei der Entwicklung und/oder bei Fehlerbehebungen helfen können.
 
