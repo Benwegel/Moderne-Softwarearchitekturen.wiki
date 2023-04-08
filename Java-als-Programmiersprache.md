@@ -13,6 +13,7 @@ Um den Richtlinien der EU gerecht zu bleiben, müssen Simulationen aller E-Fahrz
 ## Entscheidung
 
 Unsere Entscheidungsmöglichkeiten dazu, welche Programmiersprache wir für die programmiertechnische Umsetzung des Simulationsergebnisses anwenden, sind relativ begrenzt. Das liegt daran, dass wir bisher nur mit der Programmiersprache "Java" programmiert haben. Somit haben wir uns auch für Java entschieden, und andere Programmiersprachen sind nicht sehr stark in Frage gekommen.
+
 Als Entwicklungsumgebung haben wir uns für "Eclipse" entschieden. Dort haben wir "Packages" erstellt, um den Code in logisch zusammenhängende Gruppen zu organisieren und um eine gewisse Struktur zu schaffen. In diesen befinden sich die jeweiligen Klassen, die benötigt werden, um die Architektur auf programmiertechnische Weise umzusetzen, wie beispielsweise die "Pipes und Filter"-Architektur.
 
 
